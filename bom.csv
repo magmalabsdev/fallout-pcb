@@ -1,0 +1,10 @@
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+BT1,BatteryHolder_Keystone_3034_1x20mm,1,Battery_Cell,
+"D1, D2, D3, D4, D5, D6",LED_D5.0mm,6,LED,
+R1,R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal,1,R_Photo,
+"R2, R3",R_Axial_DIN0207_L6.3mm_D2.5mm_P5.08mm_Vertical,2,R,
+"R4, R5, R6, R7",R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,4,R_45deg,
+"SW1, SW5, SW6",SW_PUSH_6mm,3,SW_SPST,
+SW2,SW_SPST_REED_CT10-XXXX-G1,1,SW_Reed,
+"SW3, SW4",SW_SPST_TL3342,2,SW_Push,
+U2,CERDIP-14_W7.62mm_SideBrazed,1,74HC86,
